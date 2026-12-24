@@ -2,7 +2,8 @@
 name: Auto Sign
 on:
   schedule:
-    - cron: '0 17 * * *'
+    - cron: '23 22 * * *' # 北京时间 06:23
+    - cron: '37 4 * * *'  # 北京时间 12:37（兜底）
   workflow_dispatch:
 jobs:
   build:
